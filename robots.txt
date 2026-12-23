@@ -1,0 +1,7 @@
+# Seoul Skin Edit — pre-launch robots file.
+# The site is intentionally hidden from search engines until its own domain is connected.
+# LAUNCH CHECKLIST: when the domain is live, replace the two lines below with:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /

@@ -1,0 +1,8 @@
+# ads.txt — placeholder for launch.
+# Seoul Skin Edit has no live advertising yet and is not indexed (noindex, robots Disallow: /).
+# After connecting the .com domain and receiving Google AdSense approval, add the
+# publisher line provided in AdSense (replace the pub ID with your own):
+#
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# See README.md → "Before you publish".
