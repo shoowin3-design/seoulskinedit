@@ -17,13 +17,14 @@ kbeauty-local-edit/
 ├── terms.html                     Terms of use (informational only, not medical advice)
 ├── 404.html                       Not-found page
 ├── articles/
-│   ├── simple-4-step-korean-skincare-routine.html          (Routines, ~2,600 words)
-│   └── reading-korean-skincare-ingredients-guide.html      (Ingredients, ~2,700 words)
+│   ├── simple-4-step-korean-skincare-routine.html          (Routines, ~2,700 words)
+│   ├── reading-korean-skincare-ingredients-guide.html      (Ingredients, ~2,700 words)
+│   └── olive-young-korea-shopping-tax-refund-guide.html    (Shopping, ~2,700 words)
 ├── assets/
 │   ├── style.css                  Design system (porcelain / charcoal / terracotta / sage; Cormorant Garamond + Inter)
 │   ├── main.js                    SITE_ARTICLES data → search, topic counts, latest list, auto related articles; filters, menu, TOC, share, contact form, Seoul clock
 │   └── favicon.svg
-├── images/                        22 CC0 StockSnap photos (WebP, 1600 px wide) + SOURCES.md (photographer + photo page per file)
+├── images/                        29 photos (WebP, 1600 px wide; StockSnap CC0 + Wikimedia Commons) + SOURCES.md (photographer + source page per file)
 ├── robots.txt                     Disallow: / (pre-launch)
 ├── ads.txt                        Placeholder — see "Before you publish"
 ├── sitemap.xml                    Dormant until launch
@@ -46,7 +47,7 @@ No build step. Editing HTML/CSS/JS is enough.
 
 The site must stay invisible to search engines while it is only a local/staging build:
 
-1. **Every HTML page** (`index.html`, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `404.html`, both files in `articles/`) has this tag right after the viewport meta:
+1. **Every HTML page** (`index.html`, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `404.html`, all files in `articles/`) has this tag right after the viewport meta:
    ```html
    <meta name="robots" content="noindex, nofollow">
    ```
@@ -58,7 +59,7 @@ The site must stay invisible to search engines while it is only a local/staging 
 ### Launch checklist — when the `.com` domain is connected
 
 - [ ] Buy/attach the domain and configure HTTPS (GitHub Pages / Cloudflare Pages custom domain).
-- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (8 files: root × 6 + articles × 2 … plus any new article). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
+- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (9 files: root × 6 + articles × 3 … plus any new article). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
 - [ ] **Open robots.txt**: replace the `User-agent: * / Disallow: /` block with `User-agent: *` / `Allow: /` (keep the comment).
 - [ ] **Set SITE_URL**: replace every `https://seoulskinedit.com` with the live domain in `canonical`, `og:url`, `og:image`, `twitter:image`, `<meta property="article:...">` and all JSON-LD blocks (`index.html`, both articles, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `sitemap.xml`). `grep -rl 'seoulskinedit.com' .` lists every file.
 - [ ] **AdSense**: paste the AdSense loader into `<head>` of each page; add `<meta name="google-adsense-account" content="ca-pub-…">`. Replace each `.ad-slot` placeholder span (home band + article rail) with the real `<ins class="adsbygoogle">` unit — or delete the placeholder if you prefer no ads at launch. Add the publisher line from AdSense to `ads.txt` in the form `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`.
@@ -114,7 +115,7 @@ There is **no newsletter form** (front-end-only subscribe forms that trick reade
 
 ## Photos
 
-All 22 images are **CC0** photos from StockSnap.io, downloaded at full resolution and converted to WebP (long edge 1600 px; one portrait 1200 px). No logos, brand close-ups or close-up faces. Photographer credits are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
+All 29 images are free photos: 22 CC0 photos from StockSnap.io plus 7 travel/location photos added for the Olive Young shopping guide (4 from Wikimedia Commons under CC0, public domain or CC BY 2.0; 3 CC0 from StockSnap.io). Each was downloaded at full resolution and converted to WebP (long edge 1600 px; one portrait 1200 px). No logos, brand close-ups or close-up faces. Photographer credits and licences are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
 
 ## Tested
 

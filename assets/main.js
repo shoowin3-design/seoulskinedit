@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'olive-young-korea-shopping-tax-refund-guide.html',
+      category: 'shopping',
+      categoryLabel: 'Shopping',
+      kicker: 'The Olive Young edit',
+      title: 'Olive Young Korea Shopping Guide: Instant Tax Refunds, Best Flagships & What to Check',
+      shortTitle: 'Olive Young shopping & tax refund guide',
+      excerpt: 'How instant tax refunds work at Olive Young — the ₩15,000 minimum, the physical-passport rule, the best Seoul flagships, what to check on 1+1 sets and expiry dates, and how to pack liquids for the flight home.',
+      image: 'images/myeongdong-shopping-street.webp',
+      imageAlt: 'A busy lane in Myeongdong, Seoul, lined with stacked signs for Korean skincare and cosmetics shops',
+      date: '2026-12-24T15:00:00+09:00',
+      displayDate: '24 December 2026',
+      readTime: '12 min read'
+    },
+    {
       slug: 'reading-korean-skincare-ingredients-guide.html',
       category: 'ingredients',
       categoryLabel: 'Ingredients',

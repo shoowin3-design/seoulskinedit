@@ -1,8 +1,8 @@
 # Image sources — Seoul Skin Edit
 
-All photographs in this folder are free stock photos from **StockSnap.io**, published under the **CC0 1.0 Universal** public-domain dedication (no attribution required; credit is given anyway in captions).
+Most photographs in this folder are free stock photos from **StockSnap.io**, published under the **CC0 1.0 Universal** public-domain dedication (no attribution required; credit is given anyway in captions). A small number of Seoul location photographs added with the Olive Young shopping guide (December 2026) come from **Wikimedia Commons** and are used under their own free licences, listed in the table below: CC0 1.0, public domain, and CC BY 2.0 (attribution given in the caption and here).
 
-Each file was downloaded from its StockSnap photo page at full resolution and converted to WebP (long edge 1600 px; portrait 1200 px) for the site. No logos, brand close-ups or close-up faces were used — the photos are clean still lifes of containers, textures, towels, botanicals and flatlays.
+Each file was downloaded at full resolution (StockSnap originals via the site's download; Commons originals from the file page) and converted to WebP (long edge 1600 px; portrait 1200 px) for the site. No logos, brand close-ups or close-up faces were used.
 
 | File | Dimensions | Size | Photographer | StockSnap page | License |
 | --- | --- | --- | --- | --- | --- |
@@ -28,5 +28,12 @@ Each file was downloaded from its StockSnap photo page at full resolution and co
 | `monstera-leaf.webp` | 1600 × 1068 | 141 KB | Flat Lay Photos | [tropical-leaf-AWIXJGG2FI](https://stocksnap.io/photo/tropical-leaf-AWIXJGG2FI) | CC0 1.0 |
 | `soap-bars-white.webp` | 1600 × 1067 | 22 KB | Healthy Living | [bath-soap-JTZVBAZR80](https://stocksnap.io/photo/bath-soap-JTZVBAZR80) | CC0 1.0 |
 | `bath-soap-brush.webp` | 1600 × 1067 | 41 KB | Healthy Living | [bath-soap-BXMC5UNN4G](https://stocksnap.io/photo/bath-soap-BXMC5UNN4G) | CC0 1.0 |
+| `myeongdong-shopping-street.webp` | 1600 × 1067 | 215 KB | ume-y | [Myeongdong 2012-05-03.jpg](https://commons.wikimedia.org/wiki/File:Myeongdong_2012-05-03.jpg) (Wikimedia Commons) | CC BY 2.0 |
+| `myeongdong-night.webp` | 1600 × 1200 | 216 KB | Abasaa | [Myeongdong at night 02.JPG](https://commons.wikimedia.org/wiki/File:Myeongdong_at_night_02.JPG) (Wikimedia Commons) | Public domain |
+| `seongsu-street.webp` | 1600 × 901 | 278 KB | Aspere | [성수동 260523 14.jpg](https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%88%98%EB%8F%99_260523_14.jpg) (Wikimedia Commons) | CC0 1.0 |
+| `hongdae-street.webp` | 1600 × 1067 | 269 KB | lumoplank | [Hongdae, Seoul- Part II - Hongdae2237.jpg](https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg) (Wikimedia Commons) | CC0 1.0 |
+| `passport-tax-refund.webp` | 1600 × 1067 | 226 KB | Design by Matt | [passport-table-VECQBVM0GI](https://stocksnap.io/photo/passport-table-VECQBVM0GI) | CC0 1.0 |
+| `airport-terminal.webp` | 1600 × 1067 | 206 KB | Matt Moloney | [airport-terminal-4LNIPV0W8H](https://stocksnap.io/photo/airport-terminal-4LNIPV0W8H) | CC0 1.0 |
+| `packing-luggage.webp` | 1600 × 1067 | 165 KB | Erwan Hesry | [baggage-luggage-IFK3M3WSV4](https://stocksnap.io/photo/baggage-luggage-IFK3M3WSV4) | CC0 1.0 |
 
-— Compiled 23 December 2026. StockSnap.io license: https://creativecommons.org/publicdomain/zero/1.0/
+— Compiled 23 December 2026; Wikimedia Commons rows and StockSnap travel photos added 24 December 2026. StockSnap.io license: https://creativecommons.org/publicdomain/zero/1.0/ · CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
