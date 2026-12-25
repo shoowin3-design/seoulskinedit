@@ -20,7 +20,7 @@ kbeauty-local-edit/
 │   ├── simple-4-step-korean-skincare-routine.html          (Routines, ~2,700 words)
 │   ├── reading-korean-skincare-ingredients-guide.html      (Ingredients, ~2,700 words)
 │   ├── olive-young-korea-shopping-tax-refund-guide.html    (Shopping, ~2,700 words)
-│   └── winter-korean-skincare-barrier-guide.html           (Seasonal, ~3,400 words)
+│   └── winter-korean-skincare-barrier-guide.html           (Seasonal, ~3,900 words)
 ├── assets/
 │   ├── style.css                  Design system (porcelain / charcoal / terracotta / sage; Cormorant Garamond + Inter)
 │   ├── main.js                    SITE_ARTICLES data → search, topic counts, latest list, auto related articles; filters, menu, TOC, share, contact form, Seoul clock
