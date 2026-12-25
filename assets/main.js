@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'winter-korean-skincare-barrier-guide.html',
+      category: 'seasonal',
+      categoryLabel: 'Seasonal',
+      kicker: 'The winter edit',
+      title: 'Winter Korean Skincare Guide: Cold Wind, Heated Rooms & Barrier-First Layering',
+      shortTitle: 'Winter Korean skincare: cold wind & heated rooms',
+      excerpt: 'How to adjust a Korean routine for winter: a gentler cleanse and lukewarm water, thin hydrating layers, an occlusive seal, slower actives, winter sunscreen, and humidity rules for heated Korean rooms.',
+      image: 'images/seoul-snow-street-apgujeong.webp',
+      imageAlt: 'Snow falling on a residential street in Apgujeong, Seoul, as a person in a winter coat sweeps the sidewalk beside snow-covered trees',
+      date: '2026-12-25T15:00:00+09:00',
+      displayDate: '25 December 2026',
+      readTime: '13 min read'
+    },
+    {
       slug: 'olive-young-korea-shopping-tax-refund-guide.html',
       category: 'shopping',
       categoryLabel: 'Shopping',
