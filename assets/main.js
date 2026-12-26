@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-skincare-layering-toner-pads-travel-routine.html',
+      category: 'routines',
+      categoryLabel: 'Routines',
+      kicker: 'The layering edit',
+      title: 'Korean Skincare Layering Guide: Thin-to-Thick Order, 7-Skin Method & Flight-Ready Travel Routines',
+      shortTitle: 'Korean skincare layering: order, 7-skin & travel routine',
+      excerpt: 'The layering order behind Korean skincare — water before oil, pH and viscosity, how to use toner pads, a realistic 7-skin method, AM vs PM stacks, and a 100 ml flight-ready travel routine.',
+      image: 'images/korean-skincare-products-flatlay.webp',
+      imageAlt: 'A flat lay of Korean skincare products on a white background: cream tubes, a bottle of skin barrier calming lotion, a dropper bottle and cream jars',
+      date: '2026-12-26T15:00:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '14 min read'
+    },
+    {
       slug: 'winter-korean-skincare-barrier-guide.html',
       category: 'seasonal',
       categoryLabel: 'Seasonal',
