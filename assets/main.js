@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-moisturizer-ingredients-ceramides-panthenol-guide.html',
+      category: 'ingredients',
+      categoryLabel: 'Ingredients',
+      kicker: 'The moisture edit',
+      title: 'Korean Moisturizer Ingredients Explained: Humectants, Emollients, Occlusives & Soothing Actives',
+      shortTitle: 'Korean moisturiser ingredients: the three layers explained',
+      excerpt: 'How a Korean moisturiser works in three layers — humectants, emollients and occlusives — plus panthenol, beta-glucan, ceramides NP/EOP/AP and madecassoside, layering rules for acids and retinol, and vitamin C derivatives compared.',
+      image: 'images/moisturizer-cover-pink-jar-powder.webp',
+      imageAlt: 'An open jar of pink moisturiser beside a white spoon holding pink powder and a second jar with a mirror-bright lid on a pale pink surface',
+      date: '2026-12-27T15:00:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '20 min read'
+    },
+    {
       slug: 'korean-skincare-layering-toner-pads-travel-routine.html',
       category: 'routines',
       categoryLabel: 'Routines',
