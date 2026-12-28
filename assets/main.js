@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'seoul-kbeauty-neighborhoods-myeongdong-seongsu-hongdae-guide.html',
+      category: 'shopping',
+      categoryLabel: 'Shopping',
+      kicker: 'The neighbourhood edit',
+      title: 'Where to Shop K-Beauty in Seoul Beyond Olive Young: Myeongdong, Seongsu, Hongdae & Garosugil',
+      shortTitle: 'Seoul K-beauty shopping neighbourhoods beyond Olive Young',
+      excerpt: 'A district-by-district guide to K-beauty shopping in Seoul beyond Olive Young — Myeongdong flagships and instant refunds, Seongsu pop-ups and concept stores, Hongdae and Yeonnam make-up hunting, Garosu-gil fragrance flagships, pharmacies, hanbang herbs and department-store beauty halls, with 2026 tax-refund rules, three routes and two checklists.',
+      image: 'images/kbeauty-neighborhoods-cover-myeongdong-night.webp',
+      imageAlt: 'A lit Myeongdong street at night in Seoul, with a decorated department-store facade and the Lotte Young Plaza sign glowing beside the road',
+      date: '2026-12-28T15:00:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '16 min read'
+    },
+    {
       slug: 'korean-moisturizer-ingredients-ceramides-panthenol-guide.html',
       category: 'ingredients',
       categoryLabel: 'Ingredients',
