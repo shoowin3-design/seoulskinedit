@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'winter-to-spring-korean-skincare-transition-guide.html',
+      category: 'seasonal',
+      categoryLabel: 'Seasonal',
+      kicker: 'The spring edit',
+      title: 'Winter-to-Spring Korean Skincare Transition Guide: Adjusting Layers, Humidity Shifts & Fine-Dust Prep',
+      shortTitle: 'Winter-to-spring Korean skincare: layers, humidity & fine dust',
+      excerpt: 'How to move a Korean routine from winter occlusives to lighter spring layers in Seoul — February-to-April temperature and humidity norms, a layer-swap timeline, a temperature–humidity texture matrix, cleansing balance, the March–May yellow-dust season, a spring sunscreen plan, two checklists and a 14-day traveller plan.',
+      image: 'images/seoul-forest-cherry-blossom-cover.webp',
+      imageAlt: 'Cherry blossom branches in full bloom against a pale spring sky in Seoul Forest, Seoul',
+      date: '2026-12-29T15:00:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '18 min read'
+    },
+    {
       slug: 'seoul-kbeauty-neighborhoods-myeongdong-seongsu-hongdae-guide.html',
       category: 'shopping',
       categoryLabel: 'Shopping',

@@ -23,12 +23,13 @@ kbeauty-local-edit/
 │   ├── winter-korean-skincare-barrier-guide.html           (Seasonal, ~3,900 words)
 │   ├── korean-skincare-layering-toner-pads-travel-routine.html (Routines, ~4,700 words)
 │   ├── korean-moisturizer-ingredients-ceramides-panthenol-guide.html (Ingredients, ~6,900 words)
-│   └── seoul-kbeauty-neighborhoods-myeongdong-seongsu-hongdae-guide.html (Shopping, ~5,200 words)
+│   ├── seoul-kbeauty-neighborhoods-myeongdong-seongsu-hongdae-guide.html (Shopping, ~5,200 words)
+│   └── winter-to-spring-korean-skincare-transition-guide.html (Seasonal, ~6,300 words)
 ├── assets/
 │   ├── style.css                  Design system (porcelain / charcoal / terracotta / sage; Cormorant Garamond + Inter)
 │   ├── main.js                    SITE_ARTICLES data → search, topic counts, latest list, auto related articles; filters, menu, TOC, share, contact form, Seoul clock
 │   └── favicon.svg
-├── images/                        60 photos (WebP, 1600 px wide; StockSnap CC0 + Wikimedia Commons) + SOURCES.md (photographer + source page per file)
+├── images/                        68 photos (WebP, 1600 px wide; StockSnap CC0 + Wikimedia Commons) + SOURCES.md (photographer + source page per file)
 ├── robots.txt                     Disallow: / (pre-launch)
 ├── ads.txt                        Placeholder — see "Before you publish"
 ├── sitemap.xml                    Dormant until launch
@@ -63,7 +64,7 @@ The site must stay invisible to search engines while it is only a local/staging 
 ### Launch checklist — when the `.com` domain is connected
 
 - [ ] Buy/attach the domain and configure HTTPS (GitHub Pages / Cloudflare Pages custom domain).
-- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (13 files: root × 6 + articles × 7). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
+- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (14 files: root × 6 + articles × 8). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
 - [ ] **Open robots.txt**: replace the `User-agent: * / Disallow: /` block with `User-agent: *` / `Allow: /` (keep the comment).
 - [ ] **Set SITE_URL**: replace every `https://seoulskinedit.com` with the live domain in `canonical`, `og:url`, `og:image`, `twitter:image`, `<meta property="article:...">` and all JSON-LD blocks (`index.html`, both articles, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `sitemap.xml`). `grep -rl 'seoulskinedit.com' .` lists every file.
 - [ ] **AdSense**: paste the AdSense loader into `<head>` of each page; add `<meta name="google-adsense-account" content="ca-pub-…">`. Replace each `.ad-slot` placeholder span (home band + article rail) with the real `<ins class="adsbygoogle">` unit — or delete the placeholder if you prefer no ads at launch. Add the publisher line from AdSense to `ads.txt` in the form `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`.
@@ -119,7 +120,7 @@ There is **no newsletter form** (front-end-only subscribe forms that trick reade
 
 ## Photos
 
-All 60 images are free photos: 22 CC0 photos from StockSnap.io; 7 travel/location photos added for the Olive Young shopping guide (4 from Wikimedia Commons under CC0, public domain or CC BY 2.0; 3 CC0 from StockSnap.io); 7 winter photos added for the winter skincare guide (4 CC0 from StockSnap.io; 3 from Wikimedia Commons under CC BY 2.0, CC BY 3.0 and CC BY 4.0); 8 layering/travel photos added for the layering guide (5 from Wikimedia Commons — 1 CC0 and 4 CC BY 2.0 — plus 3 CC0 from StockSnap.io); 8 moisturiser-ingredient photos added for the moisture guide (all from Wikimedia Commons — 2 CC0, 1 public domain, 3 CC BY 2.0 and 2 CC BY 4.0); and 8 K-beauty neighbourhood photos added for the neighbourhood shopping guide (all from Wikimedia Commons — 4 CC0, 1 KOGL Type 1, 1 CC BY 2.0 and 2 CC BY 4.0). Each was downloaded at full resolution and converted to WebP (long edge 1600 px; portraits 1200 px). No logos, brand close-ups or close-up faces. Photographer credits and licences are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
+All 68 images are free photos: 22 CC0 photos from StockSnap.io; 7 travel/location photos added for the Olive Young shopping guide (4 from Wikimedia Commons under CC0, public domain or CC BY 2.0; 3 CC0 from StockSnap.io); 7 winter photos added for the winter skincare guide (4 CC0 from StockSnap.io; 3 from Wikimedia Commons under CC BY 2.0, CC BY 3.0 and CC BY 4.0); 8 layering/travel photos added for the layering guide (5 from Wikimedia Commons — 1 CC0 and 4 CC BY 2.0 — plus 3 CC0 from StockSnap.io); 8 moisturiser-ingredient photos added for the moisture guide (all from Wikimedia Commons — 2 CC0, 1 public domain, 3 CC BY 2.0 and 2 CC BY 4.0); 8 K-beauty neighbourhood photos added for the neighbourhood shopping guide (all from Wikimedia Commons — 4 CC0, 1 KOGL Type 1, 1 CC BY 2.0 and 2 CC BY 4.0); and 8 spring-transition photos added for the winter-to-spring guide (all from Wikimedia Commons — 3 CC0, 3 CC BY 2.0 and 2 CC BY 3.0). Each was downloaded at full resolution and converted to WebP (long edge 1600 px; portraits 1200 px). No logos, brand close-ups or close-up faces. Photographer credits and licences are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
 
 ## Tested
 
