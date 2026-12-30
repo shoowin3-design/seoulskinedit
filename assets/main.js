@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'am-vs-pm-korean-skincare-routine-guide.html',
+      category: 'routines',
+      categoryLabel: 'Routines',
+      kicker: 'The AM/PM edit',
+      title: 'AM vs. PM Korean Skincare Routine: Morning Protection, Evening Repair & Active Timing',
+      shortTitle: 'AM vs. PM Korean skincare routine: protection, repair & active timing',
+      excerpt: 'The two halves of a Korean routine — what morning protection and evening repair each need, when to skip the morning cleanser, when double cleansing is worth it, an active-ingredient timetable for vitamin C, niacinamide, BHA, AHA, retinoids and peptides, skin-type adjustments, a 3-minute morning, a minimal night and two checklists.',
+      image: 'images/am-pm-routine-cover-morning-curtains.webp',
+      imageAlt: 'Afternoon sun glowing through a half-drawn linen curtain above a warm-toned wall',
+      date: '2026-12-30T15:00:00+09:00',
+      displayDate: '30 December 2026',
+      readTime: '15 min read'
+    },
+    {
       slug: 'winter-to-spring-korean-skincare-transition-guide.html',
       category: 'seasonal',
       categoryLabel: 'Seasonal',
