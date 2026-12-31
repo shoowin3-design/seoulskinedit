@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-exfoliating-acids-aha-bha-pha-lha-guide.html',
+      category: 'ingredients',
+      categoryLabel: 'Ingredients',
+      kicker: 'The acid edit',
+      title: 'AHA, BHA, PHA & LHA in Korean Skincare: Exfoliating Acids, pH, Formats & Safe Pairing',
+      shortTitle: 'AHA, BHA, PHA & LHA in Korean skincare: exfoliating acids, pH & safe pairing',
+      excerpt: 'Four exfoliating-acid families compared — molecule size, water or oil solubility, representative ingredients and typical Korean ranges — plus the pH and free-acid question, how Korean and Western concentration rules differ, formats from toner pads to wash-off masks and cleansers, a skin-type frequency grid, safe pairings, over-exfoliation signs, a 14-day first-acid plan and two checklists.',
+      image: 'images/exfoliating-acids-cover-face-scrub.webp',
+      imageAlt: 'Two open tubs of a beige exfoliating face scrub, one with a small white spatula resting in it, on a dark slate surface',
+      date: '2026-12-31T15:00:00+09:00',
+      displayDate: '31 December 2026',
+      readTime: '22 min read'
+    },
+    {
       slug: 'am-vs-pm-korean-skincare-routine-guide.html',
       category: 'routines',
       categoryLabel: 'Routines',
