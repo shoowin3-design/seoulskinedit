@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'how-to-read-korean-skincare-labels-guide.html',
+      category: 'shopping',
+      categoryLabel: 'Shopping',
+      kicker: 'The label-reading edit',
+      title: 'How to Read Korean Skincare Labels: Hangul Claims, Expiration Dates (제조/사용기한), SPF/PA Ratings & Functional Seals',
+      shortTitle: 'How to read Korean skincare labels: Hangul claims, dates, SPF/PA & functional seals',
+      excerpt: 'A practical guide to reading a Korean skincare label from back to front — the ten items Korean law puts on every pack, the Hangul words for toner, skin, essence, serum, ampoule, lotion and cream, what 기능성화장품 functional seals mean, how to read 제조 (MFG), 사용기한 (EXP) and the open-jar PAO symbol, SPF and PA grades with 내수성 water resistance, refill and gift-set wording, the 전성분 order and fragrance allergens, sensitive-skin Hangul terms and two checklists.',
+      image: 'images/korean-label-guide-cover-cosmetic-shelf.webp',
+      imageAlt: 'A hand reaching for a dark blue cosmetic tube marked 50 on a round marble display of skincare bottles and jars on a wooden shelf',
+      date: '2027-01-01T15:00:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '15 min read'
+    },
+    {
       slug: 'korean-exfoliating-acids-aha-bha-pha-lha-guide.html',
       category: 'ingredients',
       categoryLabel: 'Ingredients',
@@ -234,7 +248,7 @@
   });
   document.querySelectorAll('[data-guide-count]').forEach(function (el) {
     var n = SITE_ARTICLES.length;
-    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty'];
     el.textContent = n < words.length ? words[n] : String(n);
   });
 
