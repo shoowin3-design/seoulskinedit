@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-monsoon-jangma-humid-summer-skincare-guide.html',
+      category: 'seasonal',
+      categoryLabel: 'Seasonal',
+      kicker: 'The monsoon edit',
+      title: 'Korean Monsoon (Jangma) & Humid Summer Skincare Guide: Sweat, Sebum, Air-Conditioning & Sunscreen Reapplication',
+      shortTitle: 'Korean monsoon & humid summer skincare: sweat, AC & sunscreen',
+      excerpt: 'A guide to Seoul\u2019s jangma (monsoon) and humid summer skincare \u2014 KMA 1991\u20132020 June\u2013August temperature, rain and humidity normals, the jangma period by region, how heat and 70% humidity change cleansing and layering, lighter textures, air-conditioned indoor air, sunscreen sticks, cushions and sprays for reapplication, a humid-summer routine, two checklists and an FAQ.',
+      image: 'images/monsoon-seoul-rain-night-yanghwa-ro.webp',
+      imageAlt: 'A rain-soaked Yanghwa-ro street in Seoul at night, with neon signs, traffic lights and car lamps reflected in the wet asphalt',
+      date: '2027-01-02T15:00:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '16 min read'
+    },
+    {
       slug: 'how-to-read-korean-skincare-labels-guide.html',
       category: 'shopping',
       categoryLabel: 'Shopping',

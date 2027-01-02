@@ -27,12 +27,13 @@ kbeauty-local-edit/
 │   ├── winter-to-spring-korean-skincare-transition-guide.html (Seasonal, ~6,300 words)
 │   ├── am-vs-pm-korean-skincare-routine-guide.html (Routines, ~5,500 words)
 │   ├── korean-exfoliating-acids-aha-bha-pha-lha-guide.html (Ingredients, ~7,700 words)
-│   └── how-to-read-korean-skincare-labels-guide.html (Shopping, ~6,050 words)
+│   ├── how-to-read-korean-skincare-labels-guide.html (Shopping, ~6,050 words)
+│   └── korean-monsoon-jangma-humid-summer-skincare-guide.html (Seasonal, ~5,700 words)
 ├── assets/
 │   ├── style.css                  Design system (porcelain / charcoal / terracotta / sage; Cormorant Garamond + Inter)
 │   ├── main.js                    SITE_ARTICLES data → search, topic counts, latest list, auto related articles; filters, menu, TOC, share, contact form, Seoul clock
 │   └── favicon.svg
-├── images/                        92 photos (WebP, 1600 px wide; StockSnap CC0 + Wikimedia Commons) + SOURCES.md (photographer + source page per file)
+├── images/                        100 photos (WebP, 1600 px wide; StockSnap CC0 + Wikimedia Commons + Pexels) + SOURCES.md (photographer + source page per file)
 ├── robots.txt                     Disallow: / (pre-launch)
 ├── ads.txt                        Placeholder — see "Before you publish"
 ├── sitemap.xml                    Dormant until launch
@@ -67,7 +68,7 @@ The site must stay invisible to search engines while it is only a local/staging 
 ### Launch checklist — when the `.com` domain is connected
 
 - [ ] Buy/attach the domain and configure HTTPS (GitHub Pages / Cloudflare Pages custom domain).
-- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (17 files: root × 6 + articles × 11). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
+- [ ] **Remove `noindex`**: delete the line `<meta name="robots" content="noindex, nofollow">` from every HTML file (18 files: root × 6 + articles × 12). Quick check: `grep -rl 'noindex' --include='*.html' .` must return nothing.
 - [ ] **Open robots.txt**: replace the `User-agent: * / Disallow: /` block with `User-agent: *` / `Allow: /` (keep the comment).
 - [ ] **Set SITE_URL**: replace every `https://seoulskinedit.com` with the live domain in `canonical`, `og:url`, `og:image`, `twitter:image`, `<meta property="article:...">` and all JSON-LD blocks (`index.html`, both articles, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `sitemap.xml`). `grep -rl 'seoulskinedit.com' .` lists every file.
 - [ ] **AdSense**: paste the AdSense loader into `<head>` of each page; add `<meta name="google-adsense-account" content="ca-pub-…">`. Replace each `.ad-slot` placeholder span (home band + article rail) with the real `<ins class="adsbygoogle">` unit — or delete the placeholder if you prefer no ads at launch. Add the publisher line from AdSense to `ads.txt` in the form `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`.
@@ -123,7 +124,7 @@ There is **no newsletter form** (front-end-only subscribe forms that trick reade
 
 ## Photos
 
-All 92 images are free photos: 22 CC0 photos from StockSnap.io; 7 travel/location photos added for the Olive Young shopping guide (4 from Wikimedia Commons under CC0, public domain or CC BY 2.0; 3 CC0 from StockSnap.io); 7 winter photos added for the winter skincare guide (4 CC0 from StockSnap.io; 3 from Wikimedia Commons under CC BY 2.0, CC BY 3.0 and CC BY 4.0); 8 layering/travel photos added for the layering guide (5 from Wikimedia Commons — 1 CC0 and 4 CC BY 2.0 — plus 3 CC0 from StockSnap.io); 8 moisturiser-ingredient photos added for the moisture guide (all from Wikimedia Commons — 2 CC0, 1 public domain, 3 CC BY 2.0 and 2 CC BY 4.0); 8 K-beauty neighbourhood photos added for the neighbourhood shopping guide (all from Wikimedia Commons — 4 CC0, 1 KOGL Type 1, 1 CC BY 2.0 and 2 CC BY 4.0); and 8 spring-transition photos added for the winter-to-spring guide (all from Wikimedia Commons — 3 CC0, 3 CC BY 2.0 and 2 CC BY 3.0). 8 AM/PM routine photos added for the AM vs. PM guide (7 from Wikimedia Commons — 1 CC0 and 6 CC BY 2.0 — plus 1 CC0 from StockSnap.io); and 8 exfoliating-acids photos added for the AHA/BHA/PHA/LHA guide (all from Wikimedia Commons — 4 CC BY 2.0, 1 CC BY 3.0, 1 CC BY 4.0 and 2 public domain); and 8 label-reading photos added for the Korean skincare labels guide (6 from Wikimedia Commons — 2 CC BY 2.0, 1 CC BY 4.0 and 3 public domain, including the public-domain PAO symbol rendered as an icon — plus 2 CC0 from StockSnap.io). Each was downloaded at full resolution and converted to WebP (long edge 1600 px; portraits 1200 px). No logos, brand close-ups or close-up faces. Photographer credits and licences are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
+All 100 images are free photos: 22 CC0 photos from StockSnap.io; 7 travel/location photos added for the Olive Young shopping guide (4 from Wikimedia Commons under CC0, public domain or CC BY 2.0; 3 CC0 from StockSnap.io); 7 winter photos added for the winter skincare guide (4 CC0 from StockSnap.io; 3 from Wikimedia Commons under CC BY 2.0, CC BY 3.0 and CC BY 4.0); 8 layering/travel photos added for the layering guide (5 from Wikimedia Commons — 1 CC0 and 4 CC BY 2.0 — plus 3 CC0 from StockSnap.io); 8 moisturiser-ingredient photos added for the moisture guide (all from Wikimedia Commons — 2 CC0, 1 public domain, 3 CC BY 2.0 and 2 CC BY 4.0); 8 K-beauty neighbourhood photos added for the neighbourhood shopping guide (all from Wikimedia Commons — 4 CC0, 1 KOGL Type 1, 1 CC BY 2.0 and 2 CC BY 4.0); and 8 spring-transition photos added for the winter-to-spring guide (all from Wikimedia Commons — 3 CC0, 3 CC BY 2.0 and 2 CC BY 3.0). 8 AM/PM routine photos added for the AM vs. PM guide (7 from Wikimedia Commons — 1 CC0 and 6 CC BY 2.0 — plus 1 CC0 from StockSnap.io); and 8 exfoliating-acids photos added for the AHA/BHA/PHA/LHA guide (all from Wikimedia Commons — 4 CC BY 2.0, 1 CC BY 3.0, 1 CC BY 4.0 and 2 public domain); and 8 label-reading photos added for the Korean skincare labels guide (6 from Wikimedia Commons — 2 CC BY 2.0, 1 CC BY 4.0 and 3 public domain, including the public-domain PAO symbol rendered as an icon — plus 2 CC0 from StockSnap.io); and 8 monsoon/humid-summer photos added for the jangma guide (7 from Wikimedia Commons — 6 CC BY 2.0 and 1 CC0 — plus 1 from Pexels under the Pexels License). Each was downloaded at full resolution and converted to WebP (long edge 1600 px; portraits 1200 px). No logos, brand close-ups or close-up faces. Photographer credits and licences are in the captions and in [`images/SOURCES.md`](images/SOURCES.md).
 
 ## Tested
 
